@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "356123771597",
+    "firebase_url": "https://flutter-firebase-media-default-rtdb.firebaseio.com",
+    "project_id": "flutter-firebase-media",
+    "storage_bucket": "flutter-firebase-media.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356123771597:android:9f3e8015c1d02af82bdf84",
+        "android_client_info": {
+          "package_name": "com.herrerah2006.docmedia.flutter_firebase_media"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "356123771597-lc5k47m0ona0ce9fh24g4vav8ij27qno.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArGlYNTjxcBFEw-XWEQ46LT_Q4G8vZCOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "356123771597-lc5k47m0ona0ce9fh24g4vav8ij27qno.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "356123771597-car6diuklf4hjk2q4om08bmmte4jcmp3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.herrerah2006.docmedia.flutterFirebaseMedia"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
